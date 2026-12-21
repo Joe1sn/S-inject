@@ -27,7 +27,9 @@
 
 # Update
 
-- **[2026-10-4]**添加workflow的手动触发器，其他用户只需要fork后再action中新建workflow然后run即可重新构建，从而得到二进制的编译文件
+- **[2026-12-21]** 开源许可协议更新为[mitnc](https://github.com/the-shop/mitnc/)，禁止Anthropic进行数据采集
+
+- **[2026-10-4]** 添加workflow的手动触发器，其他用户只需要fork后再action中新建workflow然后run即可重新构建，从而得到二进制的编译文件
 
 - **[2026-5-16]** 添加基础 DLL 注入的GUI测试方式。支持对选定的进程进行 远程线程注入、APC队列注入、反射式注入(manual mapping)的自动测试方式，通过测试验证软件防护DLL注入的能力
 
